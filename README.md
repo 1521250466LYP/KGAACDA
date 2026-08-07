@@ -22,3 +22,8 @@ You will need the following packages to run the code:
 * Processor: Intel Core i9-13900KF
 * Memory: 128 GB
 * GPU: NVIDIA GeForce RTX 4090
+
+
+# Compiler Version
+
+* PyCharm Community Edition 2020.3.5 x64
