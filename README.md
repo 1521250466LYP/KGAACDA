@@ -16,3 +16,9 @@ You will need the following packages to run the code:
 * torch==1.10.0
 * tqdm==4.62.3
 
+
+# Hardware Configuration
+
+* Processor: Intel Core i9-13900KF
+* Memory: 128 GB
+* GPU: NVIDIA GeForce RTX 4090
