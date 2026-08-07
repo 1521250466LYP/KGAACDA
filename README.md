@@ -24,6 +24,6 @@ You will need the following packages to run the code:
 * GPU: NVIDIA GeForce RTX 4090
 
 
-# Compiler Version
+# IDE Version
 
 * PyCharm Community Edition 2020.3.5 x64
