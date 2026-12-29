@@ -1,20 +1,15 @@
-# KGAACDA: Knowledge Graph Attention-Aware Computational Method for circRNA-Disease Association Prediction
+# Positive-Unlabeled Learning Based on Core-Set Clustering for Crotonylation Site Prediction
 
 
 # Installation
-KGAACDA is based on Pytorch and Python
+KDC_KCR is based on Pytorch and Python
 ## Requirements
 You will need the following packages to run the code:
-* dgl_cu102==0.7.2
-* matplotlib==3.5.1
-* networkx==2.6.3
-* numpy==1.21.4
-* pandas==1.3.5
-* scikit_learn==1.0.1
-* torch_scatter==2.0.9
-* scipy==1.7.3
-* torch==1.10.0
-* tqdm==4.62.3
+
+* matplotlib==3.9.2
+* numpy==1.23.5
+* scikit_learn==1.5.1
+* torch==2.2.1
 
 
 # Hardware Configuration
